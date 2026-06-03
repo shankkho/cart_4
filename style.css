@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+.content{
+    height: 100vh;
+    width: 100%;
+    background-image: url(/image/advancee.jpeg);
+    background-size: cover;
+    display: flex;
+    justify-content: end;
+    align-items: end;
+
+}
+.text{
+    
+    width: 100%;
+    background-color: rgb(241, 245, 235);
+    border-radius: 20px 20px 0px 0px;
+    padding: 20px;
+}
+h1{
+    color: rgb(15, 128, 213);
+}
+p{
+    margin-top: 10px;
+    font-size: large;
+}
+button{
+    margin-top: 20px;
+    padding: 10px 30px ;
+    border-radius: 10px;
+    border: 1px solid black;
+    margin-right: 20px;
+}
+.two{
+    background-color: rgb(15, 128, 213) ;
+    color: white;
+}
+@media (min-width :768px) {
+    h1{
+        font-size: 60px;
+    }
+    p{
+        font-size: 40px;
+    }
+    button{
+        font-size: 30px;
+    }
+}
